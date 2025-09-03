@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Báo cáo & Liên lạc</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.5;
+    }
+    header {
+      text-align: center;
+      padding: 18px;
+      background: #1877f2;
+      color: white;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      margin: 0;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+    .contact {
+      flex: 1 1 160px;
+      max-width: 220px;
+      text-align: center;
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    }
+    .contact img {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 10px;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .contact img:hover {
+      transform: scale(1.1);
+    }
+    .contact .link a {
+      display: inline-block;
+      padding: 8px 12px;
+      background: #1877f2;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+    .contact .link a:hover {
+      background: #145dbf;
+    }
+    .phone {
+      margin-top: 8px;
+      font-weight: bold;
+      color: #444;
+      font-size: 0.95rem;
+    }
+    .report-wrapper {
+      display: flex;
+      justify-content: center;
+      margin: 20px;
+    }
+    .report-box {
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .report-box h3 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    .report-box button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 12px 18px;
+      background: linear-gradient(135deg, #ff6b6b, #ff4757);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(255,71,87,0.4);
+      transition: all 0.3s ease;
+    }
+    .report-box button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(255,71,87,0.6);
+    }
+    .report-form {
+      display: none;
+      margin-top: 15px;
+      text-align: left;
+    }
+    .report-form label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    .report-form input, 
+    .report-form select, 
+    .report-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    .report-form textarea {
+      resize: none;
+    }
+    .report-form small {
+      color: red;
+      font-size: 0.8rem;
+    }
+    .report-form button {
+      width: 100%;
+      margin-top: 18px;
+      padding: 12px;
+      background: #1877f2;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    .report-form button:hover {
+      background: #145dbf;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #222;
+      color: white;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive chỉnh cho điện thoại */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.25rem;
+      }
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .contact {
+        width: 100%;
+        max-width: 320px;
+      }
+      .report-box {
+        padding: 15px;
+      }
+      .report-box h3 {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DỊCH VỤ LOA KÉO TRUNG HẰNG</h1>
+    <P>LƯU Ý:NẾU LỖI THÌ LIÊN LẠC CHÚNG TÔI ĐỂ KHẮC PHỤC SỚM NHẤT<P>
+    <P>Trân trọng cảm ơn<P></P>
+  </header>
+
+  <div class="container">
+    <div class="contact">
+      <a href="https://www.facebook.com/trung.nguyen.313570" target="_blank">
+        <img src="https://sf-static.upanhlaylink.com/img/image_202509035f1095a0dcd0ecdc65a70ae7830ecfee.jpg" alt="Facebook Trung">
+      </a>
+      <div><b>Trung</b></div>
+      <div class="link"><a href="https://www.facebook.com/trung.nguyen.313570" target="_blank">Liên lạc</a></div>
+      <div class="phone">📞 0382-854-846</div>
+    </div>
+
+    <div class="contact">
+      <a href="https://www.facebook.com/duong.thuy.hang.826320" target="_blank">
+        <img src="https://sf-static.upanhlaylink.com/img/image_202509033ffe4a6cf2e46d6e2bead3a7cffba529.jpg" alt="Facebook Hằng">
+      </a>
+      <div><b>Hằng</b></div>
+      <div class="link"><a href="https://www.facebook.com/duong.thuy.hang.826320" target="_blank">Liên lạc</a></div>
+      <div class="phone">📞 033-804-5936</div>
+    </div>
+  </div>
+
+  <div class="report-wrapper">
+    <div class="report-box">
+      <h3>GỬI YÊU CẦU TỰ ĐỘNG</h3>
+      <button onclick="toggleForm()">📌 Báo lỗi & Thuê</button>
+      
+      <div class="report-form" id="reportForm">
+        <label for="name">Tên:</label>
+        <input type="text" id="name" placeholder="Nhập tên của bạn">
+
+        <label for="address">Địa chỉ:</label>
+        <input type="text" id="address" placeholder="Nhập thôn và xã">
+        <small>* Lưu ý: chỉ cần nhập thôn và xã (cũ)</small>
+
+        <label for="device">Thiết bị:</label>
+        <select id="device">
+          <option value="loa_dung">Loa đứng</option>
+          <option value="loa_nam">Loa nằm</option>
+          <option value="loa_keo">Loa kéo</option>
+        </select>
+        <small>* Nhớ chọn đúng thiết bị</small>
+
+        <label for="phone">Số điện thoại:</label>
+        <input type="text" id="phone" placeholder="Nhập số điện thoại">
+
+        <label for="feedback">Phản hồi:</label>
+        <textarea id="feedback" rows="4" placeholder="Nhập phản hồi..."></textarea>
+
+        <button onclick="sendToTelegram()">📤 Gửi dữ liệu</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+     Sang Dev - Dịch vụ lập trình
+  </footer>
+
+  <script>
+    function toggleForm(){
+      const form = document.getElementById('reportForm');
+      form.style.display = form.style.display === 'block' ? 'none' : 'block';
+    }
+
+    function sendToTelegram(){
+      const name = document.getElementById('name').value;
+      const address = document.getElementById('address').value;
+      const device = document.getElementById('device').value;
+      const phone = document.getElementById('phone').value;
+      const feedback = document.getElementById('feedback').value;
+
+      const message = `Báo lỗi từ web:%0A👤 Tên: ${name}%0A🏠 Địa chỉ: ${address}%0A📦 Thiết bị: ${device}%0A📞 SĐT: ${phone}%0A💬 Phản hồi: ${feedback}`;
+
+      // Thay BOT_TOKEN và CHAT_ID bằng bot Telegram của bạn
+      const BOT_TOKEN = "YOUR_BOT_TOKEN";
+      const CHAT_ID = "YOUR_CHAT_ID";
+      const url = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${message}`;
+
+      fetch(url)
+        .then(response => alert("✅ Đã gửi thành công!"))
+        .catch(error => alert("❌ Có lỗi khi gửi!"));
+    }
+  </script>
+</body>
+</html>
